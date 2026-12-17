@@ -1,6 +1,12 @@
 {
-  "generatedAt": "2026-12-16T08:41:31.682Z",
+  "generatedAt": "2026-12-17T00:08:25.135Z",
   "runs": [
+    {
+      "at": "2026-12-17T00:08:25.135Z",
+      "checked": 30,
+      "changed": 4,
+      "failed": 11
+    },
     {
       "at": "2026-12-16T08:41:31.682Z",
       "checked": 10,
@@ -174,17 +180,11 @@
       "checked": 25,
       "changed": 0,
       "failed": 5
-    },
-    {
-      "at": "2026-11-15T22:54:28.798Z",
-      "checked": 25,
-      "changed": 1,
-      "failed": 5
     }
   ],
   "sources": {
     "nz-parliament-bills-search-tenancies": {
-      "lastCheckedAt": "2026-12-15T13:58:51.427Z",
+      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "2ap4zk25v1x",
@@ -212,21 +212,21 @@
       "httpStatus": 200
     },
     "nz-tenancy-services-news-rss": {
-      "lastCheckedAt": "2026-12-15T13:58:51.427Z",
+      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
       "lastChangedAt": "2026-12-14T07:59:26.669Z",
       "status": "ok",
       "hash": "20r7ftb9et5",
       "httpStatus": 200
     },
     "nz-hud-site-changes-rss": {
-      "lastCheckedAt": "2026-12-15T13:58:51.427Z",
-      "lastChangedAt": "2026-12-09T03:47:28.201Z",
-      "status": "ok",
-      "hash": "8fxj2kxztv",
+      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
+      "lastChangedAt": "2026-12-17T00:08:25.135Z",
+      "status": "changed",
+      "hash": "1od1sdjules",
       "httpStatus": 200
     },
     "nz-parliament-bills-rss": {
-      "lastCheckedAt": "2026-12-15T13:58:51.427Z",
+      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "1julxle557y",
@@ -275,7 +275,7 @@
       "httpStatus": 200
     },
     "nz-tenancy-services-law-changes": {
-      "lastCheckedAt": "2026-12-15T13:58:51.427Z",
+      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "1slnpjpnkz4",
@@ -296,10 +296,10 @@
       "httpStatus": 200
     },
     "au-nsw-fair-trading-rental-law-changes": {
-      "lastCheckedAt": "2026-12-15T13:58:51.427Z",
-      "lastChangedAt": null,
-      "status": "ok",
-      "hash": "1o438g8dzd3",
+      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
+      "lastChangedAt": "2026-12-17T00:08:25.135Z",
+      "status": "changed",
+      "hash": "sb8mkuauob",
       "httpStatus": 200
     },
     "nz-ird-bright-line-test": {
@@ -317,14 +317,14 @@
       "httpStatus": 202
     },
     "au-vic-legislation-rta-1997": {
-      "lastCheckedAt": "2026-12-15T13:58:51.427Z",
+      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "1v51snqjkwy",
       "httpStatus": 200
     },
     "au-nsw-fair-trading-news": {
-      "lastCheckedAt": "2026-12-15T13:58:51.427Z",
+      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
       "lastChangedAt": "2026-12-14T07:59:26.669Z",
       "status": "ok",
       "hash": "2c1743q88fx",
@@ -345,7 +345,7 @@
       "httpStatus": 202
     },
     "au-vic-legislation-rt-regs-2021": {
-      "lastCheckedAt": "2026-12-15T13:58:51.427Z",
+      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "xwcp83banz",
@@ -366,7 +366,7 @@
       "httpStatus": 200
     },
     "au-vic-cav-new-rental-laws": {
-      "lastCheckedAt": "2026-12-15T13:58:51.427Z",
+      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "zhn1tzjr12",
@@ -380,7 +380,7 @@
       "httpStatus": 200
     },
     "au-qld-legislation-rtra-2008-history": {
-      "lastCheckedAt": "2026-12-15T13:58:51.427Z",
+      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "nv5sqzmf7g",
@@ -394,7 +394,7 @@
       "httpStatus": 200
     },
     "au-qld-rta-rental-law-changes": {
-      "lastCheckedAt": "2026-12-15T13:58:51.427Z",
+      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "1wu4talus0f",
@@ -415,10 +415,10 @@
       "httpStatus": 200
     },
     "au-vic-cav-news-rss": {
-      "lastCheckedAt": "2026-12-15T13:58:51.427Z",
-      "lastChangedAt": "2026-12-14T07:59:26.669Z",
-      "status": "ok",
-      "hash": "60jfxmysu",
+      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
+      "lastChangedAt": "2026-12-17T00:08:25.135Z",
+      "status": "changed",
+      "hash": "1vbtzab8oxt",
       "httpStatus": 200
     },
     "nz-tenancy-services-giving-notice": {
@@ -431,12 +431,12 @@
     "au-wa-legislation-rta-1987-atom": {
       "lastCheckedAt": "2026-12-15T13:58:51.427Z",
       "lastChangedAt": null,
-      "status": "ok",
+      "status": "unreachable",
       "hash": "17xsu0njx59",
-      "httpStatus": 200
+      "httpStatus": 0
     },
     "au-qld-rta-news": {
-      "lastCheckedAt": "2026-12-15T13:58:51.427Z",
+      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
       "lastChangedAt": "2026-12-03T19:36:25.849Z",
       "status": "ok",
       "hash": "11qq0gc3jrn",
@@ -478,7 +478,7 @@
       "httpStatus": 200
     },
     "au-sa-legislation-rta-1995": {
-      "lastCheckedAt": "2026-12-15T13:58:51.427Z",
+      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "27xqe3y5p57",
@@ -492,7 +492,7 @@
       "httpStatus": 200
     },
     "au-qld-legislation-rtra-title-feed": {
-      "lastCheckedAt": "2026-12-15T13:58:51.427Z",
+      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "wvjl67o803",
@@ -506,17 +506,17 @@
       "httpStatus": 202
     },
     "au-sa-legislation-rt-regs-2025": {
-      "lastCheckedAt": "2026-12-15T13:58:51.427Z",
+      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "36lehg9qc6",
       "httpStatus": 200
     },
     "au-qld-legislation-whatsnew-feed": {
-      "lastCheckedAt": "2026-12-15T13:58:51.427Z",
-      "lastChangedAt": "2026-12-15T13:58:51.427Z",
+      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
+      "lastChangedAt": "2026-12-17T00:08:25.135Z",
       "status": "changed",
-      "hash": "3wck1eed08",
+      "hash": "1l0t0sw8xpp",
       "httpStatus": 200
     },
     "au-wa-consumer-protection-commissioner-determinations": {
@@ -562,7 +562,7 @@
       "httpStatus": 200
     },
     "au-qld-legislation-newbills-feed": {
-      "lastCheckedAt": "2026-12-15T13:58:51.427Z",
+      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
       "lastChangedAt": "2026-12-03T19:36:25.849Z",
       "status": "ok",
       "hash": "1j6ns1e6r48",
@@ -598,6 +598,76 @@
     }
   },
   "events": [
+    {
+      "id": "ev_nz-hud-site-changes-rss_1od1sdjules",
+      "sourceId": "nz-hud-site-changes-rss",
+      "detectedAt": "2026-12-17T00:08:25.135Z",
+      "title": "HUD / MCERT site-wide page-change RSS (allchanges) changed",
+      "url": "https://www.hud.govt.nz/home/allchanges",
+      "summary": "6 lines added.",
+      "addedLines": [
+        "OIA response to MCERT2026-010501 – Opportunity cost of mandatory repayment timeframes in the Retirement Villages Act | https://www.hud.govt.nz/documents/oia-response-to-mcert2026-010501-opportunity-cost-of-mandatory-repayment-timeframes-in-the-retirement-villages-act | Wed, 16 D…",
+        "OIA response to MCERT2026-011014 -- Crown spend on underwrites in KiwiBuild and the Residential Development Underwrite (RDU) | https://www.hud.govt.nz/documents/oia-response-to-mcert2026-011014-crown-spend-on-underwrites-in-kiwibuild-and-the-residential-development-underwrite-rd…",
+        "OIA response to MCERT2026-011081 – Kāpiti Housing Trust Grant funding agreement payment requests | https://www.hud.govt.nz/documents/oia-response-to-mcert2026-011081-kapiti-housing-trust-grant-funding-agreement-payment-requests | Wed, 16 Dec 2026 14:03:30 +1300",
+        "OIA response to MCERT2026-010946 – Matapōuri housing and infrastructure projects | https://www.hud.govt.nz/documents/oia-response-to-mcert2026-010946-matapouri-housing-and-infrastructure-projects | Wed, 16 Dec 2026 14:02:47 +1300",
+        "OIA response to MCERT2026-010052 – Disclosures and appointments of Housing Expert Advisory Group (HEAG) | https://www.hud.govt.nz/documents/oia-response-to-mcert2026-010052-disclosures-and-appointments-of-housing-expert-advisory-group-heag | Wed, 16 Dec 2026 13:58:15 +1300",
+        "Budget 2024 and 2025 funded housing delivery dashboard for November 2026 | https://www.hud.govt.nz/documents/budget-2024-and-2025-funded-housing-delivery-dashboard-for-november-2026 | Thu, 10 Dec 2026 08:54:15 +1300"
+      ],
+      "removedLines": [],
+      "ai": null
+    },
+    {
+      "id": "ev_au-nsw-fair-trading-rental-law-changes_sb8mkuauob",
+      "sourceId": "au-nsw-fair-trading-rental-law-changes",
+      "detectedAt": "2026-12-17T00:08:25.135Z",
+      "title": "NSW Fair Trading - Changes to rental laws (timeline page) changed",
+      "url": "https://www.nsw.gov.au/departments-and-agencies/fair-trading/news/changes-to-rental-laws",
+      "summary": "24 lines added, 2 no longer there.",
+      "addedLines": [
+        "16 December 2026",
+        "making it easier to move between properties with Smart Rental Bonds",
+        "strengthening privacy protections for renters and improving transparency in rental advertisements.",
+        "Expected in 2027",
+        "The NSW Parliament passed reforms in September 2026 that will:",
+        "strengthen privacy protections for renters by limiting what personal information can be collected, used, stored and destroyed",
+        "introduce a standard rental application form",
+        "require disclosure when rental advertisement images have been digitally altered or generated and may misrepresent a property",
+        "require disclosure of embedded utility networks before entering into a tenancy agreement.",
+        "Supporting regulations and implementation materials are being developed. The reforms are expected to commence in 2027.",
+        "Rental application privacy and transparency",
+        "New laws passed by the NSW Parliament in September 2026 will strengthen privacy protections for renters and improve transparency in rental advertisements."
+      ],
+      "removedLines": [],
+      "ai": null
+    },
+    {
+      "id": "ev_au-vic-cav-news-rss_1vbtzab8oxt",
+      "sourceId": "au-vic-cav-news-rss",
+      "detectedAt": "2026-12-17T00:08:25.135Z",
+      "title": "Consumer Affairs Victoria - News alerts RSS changed",
+      "url": "https://www.consumer.vic.gov.au/RSS.aspx?RssType=newsalerts",
+      "summary": "1 line added.",
+      "addedLines": [
+        "Agency and director fined and suspended for underquoting | https://www.consumer.vic.gov.au/latest-news/agency-and-director-fined-and-suspended-for-underquoting | Tue, 15 Dec 2026 10:49:00"
+      ],
+      "removedLines": [],
+      "ai": null
+    },
+    {
+      "id": "ev_au-qld-legislation-whatsnew-feed_1l0t0sw8xpp",
+      "sourceId": "au-qld-legislation-whatsnew-feed",
+      "detectedAt": "2026-12-17T00:08:25.135Z",
+      "title": "Queensland legislation - What's New Atom feed (bills, as made, in force) changed",
+      "url": "https://www.legislation.qld.gov.au/feed?id=whatsnew",
+      "summary": "3 lines added, 1 no longer there.",
+      "addedLines": [
+        "Planning Regulation 2017 | sl-2017-0078 | 2026-12-16T00:00:00+10:00",
+        "Workers’ Compensation and Rehabilitation Act 2003 | act-2003-027 | 2026-12-16T00:00:00+10:00",
+        "Workers’ Compensation and Rehabilitation Regulation 2025 | sl-2025-0116 | 2026-12-15T00:00:00+10:00"
+      ],
+      "removedLines": [],
+      "ai": null
+    },
     {
       "id": "ev_au-qld-legislation-whatsnew-feed_3wck1eed08",
       "sourceId": "au-qld-legislation-whatsnew-feed",
