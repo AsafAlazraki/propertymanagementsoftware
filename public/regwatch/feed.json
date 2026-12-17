@@ -1,6 +1,12 @@
 {
-  "generatedAt": "2026-12-17T00:08:25.135Z",
+  "generatedAt": "2026-12-17T22:11:01.914Z",
   "runs": [
+    {
+      "at": "2026-12-17T22:11:01.914Z",
+      "checked": 30,
+      "changed": 5,
+      "failed": 10
+    },
     {
       "at": "2026-12-17T00:08:25.135Z",
       "checked": 30,
@@ -174,17 +180,11 @@
       "checked": 25,
       "changed": 4,
       "failed": 5
-    },
-    {
-      "at": "2026-11-17T01:55:03.618Z",
-      "checked": 25,
-      "changed": 0,
-      "failed": 5
     }
   ],
   "sources": {
     "nz-parliament-bills-search-tenancies": {
-      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
+      "lastCheckedAt": "2026-12-17T22:11:01.914Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "2ap4zk25v1x",
@@ -212,21 +212,21 @@
       "httpStatus": 200
     },
     "nz-tenancy-services-news-rss": {
-      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
+      "lastCheckedAt": "2026-12-17T22:11:01.914Z",
       "lastChangedAt": "2026-12-14T07:59:26.669Z",
       "status": "ok",
       "hash": "20r7ftb9et5",
       "httpStatus": 200
     },
     "nz-hud-site-changes-rss": {
-      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
-      "lastChangedAt": "2026-12-17T00:08:25.135Z",
+      "lastCheckedAt": "2026-12-17T22:11:01.914Z",
+      "lastChangedAt": "2026-12-17T22:11:01.914Z",
       "status": "changed",
-      "hash": "1od1sdjules",
+      "hash": "28vj8gcky2r",
       "httpStatus": 200
     },
     "nz-parliament-bills-rss": {
-      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
+      "lastCheckedAt": "2026-12-17T22:11:01.914Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "1julxle557y",
@@ -275,7 +275,7 @@
       "httpStatus": 200
     },
     "nz-tenancy-services-law-changes": {
-      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
+      "lastCheckedAt": "2026-12-17T22:11:01.914Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "1slnpjpnkz4",
@@ -296,9 +296,9 @@
       "httpStatus": 200
     },
     "au-nsw-fair-trading-rental-law-changes": {
-      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
+      "lastCheckedAt": "2026-12-17T22:11:01.914Z",
       "lastChangedAt": "2026-12-17T00:08:25.135Z",
-      "status": "changed",
+      "status": "ok",
       "hash": "sb8mkuauob",
       "httpStatus": 200
     },
@@ -317,17 +317,17 @@
       "httpStatus": 202
     },
     "au-vic-legislation-rta-1997": {
-      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
+      "lastCheckedAt": "2026-12-17T22:11:01.914Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "1v51snqjkwy",
       "httpStatus": 200
     },
     "au-nsw-fair-trading-news": {
-      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
-      "lastChangedAt": "2026-12-14T07:59:26.669Z",
-      "status": "ok",
-      "hash": "2c1743q88fx",
+      "lastCheckedAt": "2026-12-17T22:11:01.914Z",
+      "lastChangedAt": "2026-12-17T22:11:01.914Z",
+      "status": "changed",
+      "hash": "icqizx9ix1",
       "httpStatus": 200
     },
     "nz-hud-methamphetamine-regulations": {
@@ -345,7 +345,7 @@
       "httpStatus": 202
     },
     "au-vic-legislation-rt-regs-2021": {
-      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
+      "lastCheckedAt": "2026-12-17T22:11:01.914Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "xwcp83banz",
@@ -366,7 +366,7 @@
       "httpStatus": 200
     },
     "au-vic-cav-new-rental-laws": {
-      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
+      "lastCheckedAt": "2026-12-17T22:11:01.914Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "zhn1tzjr12",
@@ -380,7 +380,7 @@
       "httpStatus": 200
     },
     "au-qld-legislation-rtra-2008-history": {
-      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
+      "lastCheckedAt": "2026-12-17T22:11:01.914Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "nv5sqzmf7g",
@@ -394,7 +394,7 @@
       "httpStatus": 200
     },
     "au-qld-rta-rental-law-changes": {
-      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
+      "lastCheckedAt": "2026-12-17T22:11:01.914Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "1wu4talus0f",
@@ -415,10 +415,10 @@
       "httpStatus": 200
     },
     "au-vic-cav-news-rss": {
-      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
-      "lastChangedAt": "2026-12-17T00:08:25.135Z",
+      "lastCheckedAt": "2026-12-17T22:11:01.914Z",
+      "lastChangedAt": "2026-12-17T22:11:01.914Z",
       "status": "changed",
-      "hash": "1vbtzab8oxt",
+      "hash": "2czh85bfg71",
       "httpStatus": 200
     },
     "nz-tenancy-services-giving-notice": {
@@ -429,14 +429,14 @@
       "httpStatus": 200
     },
     "au-wa-legislation-rta-1987-atom": {
-      "lastCheckedAt": "2026-12-15T13:58:51.427Z",
+      "lastCheckedAt": "2026-12-17T22:11:01.914Z",
       "lastChangedAt": null,
-      "status": "unreachable",
+      "status": "ok",
       "hash": "17xsu0njx59",
-      "httpStatus": 0
+      "httpStatus": 200
     },
     "au-qld-rta-news": {
-      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
+      "lastCheckedAt": "2026-12-17T22:11:01.914Z",
       "lastChangedAt": "2026-12-03T19:36:25.849Z",
       "status": "ok",
       "hash": "11qq0gc3jrn",
@@ -478,7 +478,7 @@
       "httpStatus": 200
     },
     "au-sa-legislation-rta-1995": {
-      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
+      "lastCheckedAt": "2026-12-17T22:11:01.914Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "27xqe3y5p57",
@@ -492,7 +492,7 @@
       "httpStatus": 200
     },
     "au-qld-legislation-rtra-title-feed": {
-      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
+      "lastCheckedAt": "2026-12-17T22:11:01.914Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "wvjl67o803",
@@ -506,17 +506,17 @@
       "httpStatus": 202
     },
     "au-sa-legislation-rt-regs-2025": {
-      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
+      "lastCheckedAt": "2026-12-17T22:11:01.914Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "36lehg9qc6",
       "httpStatus": 200
     },
     "au-qld-legislation-whatsnew-feed": {
-      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
-      "lastChangedAt": "2026-12-17T00:08:25.135Z",
+      "lastCheckedAt": "2026-12-17T22:11:01.914Z",
+      "lastChangedAt": "2026-12-17T22:11:01.914Z",
       "status": "changed",
-      "hash": "1l0t0sw8xpp",
+      "hash": "o31y0jakvm",
       "httpStatus": 200
     },
     "au-wa-consumer-protection-commissioner-determinations": {
@@ -562,10 +562,10 @@
       "httpStatus": 200
     },
     "au-qld-legislation-newbills-feed": {
-      "lastCheckedAt": "2026-12-17T00:08:25.135Z",
-      "lastChangedAt": "2026-12-03T19:36:25.849Z",
-      "status": "ok",
-      "hash": "1j6ns1e6r48",
+      "lastCheckedAt": "2026-12-17T22:11:01.914Z",
+      "lastChangedAt": "2026-12-17T22:11:01.914Z",
+      "status": "changed",
+      "hash": "r42zyke8jz",
       "httpStatus": 200
     },
     "au-sa-cbs-news": {
@@ -598,6 +598,78 @@
     }
   },
   "events": [
+    {
+      "id": "ev_nz-hud-site-changes-rss_28vj8gcky2r",
+      "sourceId": "nz-hud-site-changes-rss",
+      "detectedAt": "2026-12-17T22:11:01.914Z",
+      "title": "HUD / MCERT site-wide page-change RSS (allchanges) changed",
+      "url": "https://www.hud.govt.nz/home/allchanges",
+      "summary": "1 line added.",
+      "addedLines": [
+        "OIA response to MCERT2026-010798 – Toitū Tairāwhiti Housing 2022 investment approval and iwi authority | https://www.hud.govt.nz/documents/oia-response-to-mcert2026-010798-toitu-tairawhiti-housing-2022-investment-approval-and-iwi-authority | Wed, 16 Dec 2026 14:13:23 +1300"
+      ],
+      "removedLines": [],
+      "ai": null
+    },
+    {
+      "id": "ev_au-nsw-fair-trading-news_icqizx9ix1",
+      "sourceId": "au-nsw-fair-trading-news",
+      "detectedAt": "2026-12-17T22:11:01.914Z",
+      "title": "NSW Fair Trading - news and announcements (latest 10) changed",
+      "url": "https://www.nsw.gov.au/departments-and-agencies/fair-trading/news",
+      "summary": "5 lines added, 5 no longer there.",
+      "addedLines": [
+        "Showing 1 - 10 of 271 results",
+        "17 December 2026",
+        "Hilton Robert Steel disqualified for 18 months",
+        "NSW Fair Trading has taken disciplinary action against Mr Hilton Robert Steel (Motor Vehicle Tradesperson’s Certificate No. MVTC183744).",
+        "28"
+      ],
+      "removedLines": [],
+      "ai": null
+    },
+    {
+      "id": "ev_au-vic-cav-news-rss_2czh85bfg71",
+      "sourceId": "au-vic-cav-news-rss",
+      "detectedAt": "2026-12-17T22:11:01.914Z",
+      "title": "Consumer Affairs Victoria - News alerts RSS changed",
+      "url": "https://www.consumer.vic.gov.au/RSS.aspx?RssType=newsalerts",
+      "summary": "1 line added.",
+      "addedLines": [
+        "Roya Real Estate and its director accused of rental bidding | https://www.consumer.vic.gov.au/latest-news/roya-real-estate-and-its-director-accused-of-rental-bidding | Thu, 17 Dec 2026 02:31:00"
+      ],
+      "removedLines": [],
+      "ai": null
+    },
+    {
+      "id": "ev_au-qld-legislation-whatsnew-feed_o31y0jakvm",
+      "sourceId": "au-qld-legislation-whatsnew-feed",
+      "detectedAt": "2026-12-17T22:11:01.914Z",
+      "title": "Queensland legislation - What's New Atom feed (bills, as made, in force) changed",
+      "url": "https://www.legislation.qld.gov.au/feed?id=whatsnew",
+      "summary": "6 lines added, 2 no longer there.",
+      "addedLines": [
+        "Rural and Regional Adjustment Amendment Regulation 2026 | sl-2026-0181 | 2026-12-18T00:00:00+10:00",
+        "Fire Services (Smoke Alarms) Amendment Regulation 2026 | sl-2026-0182 | 2026-12-18T00:00:00+10:00",
+        "Proclamation—Waste Reduction and Recycling (Strengthening the Container Refund Scheme) Amendment Act 2026 (commencing remaining provisions) | sl-2026-0183 | 2026-12-18T00:00:00+10:00",
+        "Waste Reduction and Recycling and Other Legislation Amendment Regulation 2026 | sl-2026-0184 | 2026-12-18T00:00:00+10:00",
+        "Major Sports Facilities (Brisbane Stadium (Lang Park)) Amendment Regulation 2026 | sl-2026-0185 | 2026-12-18T00:00:00+10:00",
+        "Planning (State Assessment and Referral Agency) and Other Legislation Amendment Regulation 2026 | sl-2026-0186 | 2026-12-18T00:00:00+10:00"
+      ],
+      "removedLines": [],
+      "ai": null
+    },
+    {
+      "id": "ev_au-qld-legislation-newbills-feed_r42zyke8jz",
+      "sourceId": "au-qld-legislation-newbills-feed",
+      "detectedAt": "2026-12-17T22:11:01.914Z",
+      "title": "Queensland legislation - new bills Atom feed changed",
+      "url": "https://www.legislation.qld.gov.au/feed?id=newbills",
+      "summary": "2 no longer there.",
+      "addedLines": [],
+      "removedLines": [],
+      "ai": null
+    },
     {
       "id": "ev_nz-hud-site-changes-rss_1od1sdjules",
       "sourceId": "nz-hud-site-changes-rss",
