@@ -1,6 +1,12 @@
 {
-  "generatedAt": "2026-12-22T23:11:17.609Z",
+  "generatedAt": "2026-12-23T23:04:06.141Z",
   "runs": [
+    {
+      "at": "2026-12-23T23:04:06.141Z",
+      "checked": 30,
+      "changed": 3,
+      "failed": 10
+    },
     {
       "at": "2026-12-22T23:11:17.609Z",
       "checked": 30,
@@ -174,17 +180,11 @@
       "checked": 30,
       "changed": 2,
       "failed": 10
-    },
-    {
-      "at": "2026-11-22T23:41:35.879Z",
-      "checked": 30,
-      "changed": 1,
-      "failed": 11
     }
   ],
   "sources": {
     "nz-parliament-bills-search-tenancies": {
-      "lastCheckedAt": "2026-12-22T23:11:17.609Z",
+      "lastCheckedAt": "2026-12-23T23:04:06.141Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "2ap4zk25v1x",
@@ -212,21 +212,21 @@
       "httpStatus": 200
     },
     "nz-tenancy-services-news-rss": {
-      "lastCheckedAt": "2026-12-22T23:11:17.609Z",
+      "lastCheckedAt": "2026-12-23T23:04:06.141Z",
       "lastChangedAt": "2026-12-14T07:59:26.669Z",
       "status": "ok",
       "hash": "20r7ftb9et5",
       "httpStatus": 200
     },
     "nz-hud-site-changes-rss": {
-      "lastCheckedAt": "2026-12-22T23:11:17.609Z",
+      "lastCheckedAt": "2026-12-23T23:04:06.141Z",
       "lastChangedAt": "2026-12-17T22:11:01.914Z",
       "status": "ok",
       "hash": "28vj8gcky2r",
       "httpStatus": 200
     },
     "nz-parliament-bills-rss": {
-      "lastCheckedAt": "2026-12-22T23:11:17.609Z",
+      "lastCheckedAt": "2026-12-23T23:04:06.141Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "1julxle557y",
@@ -275,7 +275,7 @@
       "httpStatus": 200
     },
     "nz-tenancy-services-law-changes": {
-      "lastCheckedAt": "2026-12-22T23:11:17.609Z",
+      "lastCheckedAt": "2026-12-23T23:04:06.141Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "1slnpjpnkz4",
@@ -296,7 +296,7 @@
       "httpStatus": 200
     },
     "au-nsw-fair-trading-rental-law-changes": {
-      "lastCheckedAt": "2026-12-22T23:11:17.609Z",
+      "lastCheckedAt": "2026-12-23T23:04:06.141Z",
       "lastChangedAt": "2026-12-22T00:41:52.669Z",
       "status": "ok",
       "hash": "280ads1fw9g",
@@ -317,17 +317,17 @@
       "httpStatus": 202
     },
     "au-vic-legislation-rta-1997": {
-      "lastCheckedAt": "2026-12-22T23:11:17.609Z",
+      "lastCheckedAt": "2026-12-23T23:04:06.141Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "1v51snqjkwy",
       "httpStatus": 200
     },
     "au-nsw-fair-trading-news": {
-      "lastCheckedAt": "2026-12-22T23:11:17.609Z",
-      "lastChangedAt": "2026-12-22T00:41:52.669Z",
-      "status": "ok",
-      "hash": "1lfl2ns8ily",
+      "lastCheckedAt": "2026-12-23T23:04:06.141Z",
+      "lastChangedAt": "2026-12-23T23:04:06.141Z",
+      "status": "changed",
+      "hash": "10h0k3ob0z9",
       "httpStatus": 200
     },
     "nz-hud-methamphetamine-regulations": {
@@ -345,7 +345,7 @@
       "httpStatus": 202
     },
     "au-vic-legislation-rt-regs-2021": {
-      "lastCheckedAt": "2026-12-22T23:11:17.609Z",
+      "lastCheckedAt": "2026-12-23T23:04:06.141Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "xwcp83banz",
@@ -366,7 +366,7 @@
       "httpStatus": 200
     },
     "au-vic-cav-new-rental-laws": {
-      "lastCheckedAt": "2026-12-22T23:11:17.609Z",
+      "lastCheckedAt": "2026-12-23T23:04:06.141Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "zhn1tzjr12",
@@ -380,7 +380,7 @@
       "httpStatus": 200
     },
     "au-qld-legislation-rtra-2008-history": {
-      "lastCheckedAt": "2026-12-22T23:11:17.609Z",
+      "lastCheckedAt": "2026-12-23T23:04:06.141Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "nv5sqzmf7g",
@@ -394,7 +394,7 @@
       "httpStatus": 200
     },
     "au-qld-rta-rental-law-changes": {
-      "lastCheckedAt": "2026-12-22T23:11:17.609Z",
+      "lastCheckedAt": "2026-12-23T23:04:06.141Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "1wu4talus0f",
@@ -415,10 +415,10 @@
       "httpStatus": 200
     },
     "au-vic-cav-news-rss": {
-      "lastCheckedAt": "2026-12-22T23:11:17.609Z",
-      "lastChangedAt": "2026-12-22T00:41:52.669Z",
-      "status": "ok",
-      "hash": "njvwq8cyhu",
+      "lastCheckedAt": "2026-12-23T23:04:06.141Z",
+      "lastChangedAt": "2026-12-23T23:04:06.141Z",
+      "status": "changed",
+      "hash": "105ltj6d91f",
       "httpStatus": 200
     },
     "nz-tenancy-services-giving-notice": {
@@ -429,14 +429,14 @@
       "httpStatus": 200
     },
     "au-wa-legislation-rta-1987-atom": {
-      "lastCheckedAt": "2026-12-22T23:11:17.609Z",
+      "lastCheckedAt": "2026-12-23T23:04:06.141Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "17xsu0njx59",
       "httpStatus": 200
     },
     "au-qld-rta-news": {
-      "lastCheckedAt": "2026-12-22T23:11:17.609Z",
+      "lastCheckedAt": "2026-12-23T23:04:06.141Z",
       "lastChangedAt": "2026-12-22T00:41:52.669Z",
       "status": "ok",
       "hash": "28btkymlkvt",
@@ -478,7 +478,7 @@
       "httpStatus": 200
     },
     "au-sa-legislation-rta-1995": {
-      "lastCheckedAt": "2026-12-22T23:11:17.609Z",
+      "lastCheckedAt": "2026-12-23T23:04:06.141Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "27xqe3y5p57",
@@ -492,7 +492,7 @@
       "httpStatus": 200
     },
     "au-qld-legislation-rtra-title-feed": {
-      "lastCheckedAt": "2026-12-22T23:11:17.609Z",
+      "lastCheckedAt": "2026-12-23T23:04:06.141Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "wvjl67o803",
@@ -506,17 +506,17 @@
       "httpStatus": 202
     },
     "au-sa-legislation-rt-regs-2025": {
-      "lastCheckedAt": "2026-12-22T23:11:17.609Z",
+      "lastCheckedAt": "2026-12-23T23:04:06.141Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "36lehg9qc6",
       "httpStatus": 200
     },
     "au-qld-legislation-whatsnew-feed": {
-      "lastCheckedAt": "2026-12-22T23:11:17.609Z",
-      "lastChangedAt": "2026-12-22T00:41:52.669Z",
-      "status": "ok",
-      "hash": "25l862iq0my",
+      "lastCheckedAt": "2026-12-23T23:04:06.141Z",
+      "lastChangedAt": "2026-12-23T23:04:06.141Z",
+      "status": "changed",
+      "hash": "i4hym26tkk",
       "httpStatus": 200
     },
     "au-wa-consumer-protection-commissioner-determinations": {
@@ -562,7 +562,7 @@
       "httpStatus": 200
     },
     "au-qld-legislation-newbills-feed": {
-      "lastCheckedAt": "2026-12-22T23:11:17.609Z",
+      "lastCheckedAt": "2026-12-23T23:04:06.141Z",
       "lastChangedAt": "2026-12-19T21:25:59.527Z",
       "status": "ok",
       "hash": "182m79b94sb",
@@ -598,6 +598,48 @@
     }
   },
   "events": [
+    {
+      "id": "ev_au-nsw-fair-trading-news_10h0k3ob0z9",
+      "sourceId": "au-nsw-fair-trading-news",
+      "detectedAt": "2026-12-23T23:04:06.141Z",
+      "title": "NSW Fair Trading - news and announcements (latest 10) changed",
+      "url": "https://www.nsw.gov.au/departments-and-agencies/fair-trading/news",
+      "summary": "4 lines added, 4 no longer there.",
+      "addedLines": [
+        "Showing 1 - 10 of 273 results",
+        "23 December 2026",
+        "Luke Douglas Spinley disqualified for 12 months",
+        "NSW Fair Trading has taken disciplinary action against Luke Douglas Spinley (former holder of Motor Vehicle Tradesperson’s Certificate No. MVTC166240 & MVTC154685)."
+      ],
+      "removedLines": [],
+      "ai": null
+    },
+    {
+      "id": "ev_au-vic-cav-news-rss_105ltj6d91f",
+      "sourceId": "au-vic-cav-news-rss",
+      "detectedAt": "2026-12-23T23:04:06.141Z",
+      "title": "Consumer Affairs Victoria - News alerts RSS changed",
+      "url": "https://www.consumer.vic.gov.au/RSS.aspx?RssType=newsalerts",
+      "summary": "1 line added.",
+      "addedLines": [
+        "Company director charged for leaving caravan customers tens of thousands out of pocket | https://www.consumer.vic.gov.au/latest-news/company-director-charged-for-leaving-caravan-customers-tens-of-thousands-out-of-pocket | Wed, 23 Dec 2026 04:00:00"
+      ],
+      "removedLines": [],
+      "ai": null
+    },
+    {
+      "id": "ev_au-qld-legislation-whatsnew-feed_i4hym26tkk",
+      "sourceId": "au-qld-legislation-whatsnew-feed",
+      "detectedAt": "2026-12-23T23:04:06.141Z",
+      "title": "Queensland legislation - What's New Atom feed (bills, as made, in force) changed",
+      "url": "https://www.legislation.qld.gov.au/feed?id=whatsnew",
+      "summary": "1 line added, 1 no longer there.",
+      "addedLines": [
+        "Work Health and Safety (Codes of Practice) (Tilt-up and Precast Construction) Amendment Notice 2026 | sl-2026-0187 | 2026-12-24T00:00:00+10:00"
+      ],
+      "removedLines": [],
+      "ai": null
+    },
     {
       "id": "ev_au-nsw-fair-trading-rental-law-changes_280ads1fw9g",
       "sourceId": "au-nsw-fair-trading-rental-law-changes",
