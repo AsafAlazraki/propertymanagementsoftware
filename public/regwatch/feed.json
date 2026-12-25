@@ -1,6 +1,12 @@
 {
-  "generatedAt": "2026-12-24T23:02:30.406Z",
+  "generatedAt": "2026-12-25T23:01:59.264Z",
   "runs": [
+    {
+      "at": "2026-12-25T23:01:59.264Z",
+      "checked": 59,
+      "changed": 4,
+      "failed": 10
+    },
     {
       "at": "2026-12-24T23:02:30.406Z",
       "checked": 30,
@@ -174,24 +180,18 @@
       "checked": 30,
       "changed": 2,
       "failed": 10
-    },
-    {
-      "at": "2026-11-25T02:35:28.320Z",
-      "checked": 30,
-      "changed": 2,
-      "failed": 10
     }
   ],
   "sources": {
     "nz-parliament-bills-search-tenancies": {
-      "lastCheckedAt": "2026-12-24T23:02:30.406Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "2ap4zk25v1x",
       "httpStatus": 200
     },
     "nz-taxpolicy-home-news": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": "2026-12-12T09:40:50.578Z",
       "status": "ok",
       "hash": "1u86g1174fi",
@@ -205,42 +205,42 @@
       "httpStatus": 202
     },
     "nz-ird-residential-rental-income": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "1ixezz690kw",
       "httpStatus": 200
     },
     "nz-tenancy-services-news-rss": {
-      "lastCheckedAt": "2026-12-24T23:02:30.406Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": "2026-12-14T07:59:26.669Z",
       "status": "ok",
       "hash": "20r7ftb9et5",
       "httpStatus": 200
     },
     "nz-hud-site-changes-rss": {
-      "lastCheckedAt": "2026-12-24T23:02:30.406Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": "2026-12-17T22:11:01.914Z",
       "status": "ok",
       "hash": "28vj8gcky2r",
       "httpStatus": 200
     },
     "nz-parliament-bills-rss": {
-      "lastCheckedAt": "2026-12-24T23:02:30.406Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "1julxle557y",
       "httpStatus": 200
     },
     "nz-taxpolicy-sitemap": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
-      "lastChangedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
+      "lastChangedAt": "2026-12-25T23:01:59.264Z",
       "status": "changed",
-      "hash": "1uk0ovhw5e4",
+      "hash": "26zolfyjr4e",
       "httpStatus": 200
     },
     "nz-ird-rental-property-deductions": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "18ye54xetsp",
@@ -254,56 +254,56 @@
       "httpStatus": 202
     },
     "nz-tenancy-tribunal-practice-directions": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "9iezi2hwk1",
       "httpStatus": 200
     },
     "nz-privacy-commissioner-whats-new-rss": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": "2026-12-05T01:00:28.273Z",
       "status": "ok",
       "hash": "11n8l7oqstl",
       "httpStatus": 200
     },
     "nz-tenancy-tribunal-orders-solr": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
-      "lastChangedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
+      "lastChangedAt": "2026-12-25T23:01:59.264Z",
       "status": "changed",
-      "hash": "161u90pl993",
+      "hash": "102mr3f5mhi",
       "httpStatus": 200
     },
     "nz-tenancy-services-law-changes": {
-      "lastCheckedAt": "2026-12-24T23:02:30.406Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "1slnpjpnkz4",
       "httpStatus": 200
     },
     "nz-hud-rta-amendment-act-2024": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": "2026-12-18T22:05:23.312Z",
-      "status": "changed",
+      "status": "ok",
       "hash": "1355nh85c9g",
       "httpStatus": 200
     },
     "nz-employment-public-holidays": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "oahzyddbti",
       "httpStatus": 200
     },
     "au-nsw-fair-trading-rental-law-changes": {
-      "lastCheckedAt": "2026-12-24T23:02:30.406Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": "2026-12-22T00:41:52.669Z",
       "status": "ok",
       "hash": "280ads1fw9g",
       "httpStatus": 200
     },
     "nz-ird-bright-line-test": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "22lsdnk3qpc",
@@ -317,21 +317,21 @@
       "httpStatus": 202
     },
     "au-vic-legislation-rta-1997": {
-      "lastCheckedAt": "2026-12-24T23:02:30.406Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "1v51snqjkwy",
       "httpStatus": 200
     },
     "au-nsw-fair-trading-news": {
-      "lastCheckedAt": "2026-12-24T23:02:30.406Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": "2026-12-24T23:02:30.406Z",
-      "status": "changed",
+      "status": "ok",
       "hash": "28e6hcg7f5z",
       "httpStatus": 200
     },
     "nz-hud-methamphetamine-regulations": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "1enjgy8i16l",
@@ -345,60 +345,60 @@
       "httpStatus": 202
     },
     "au-vic-legislation-rt-regs-2021": {
-      "lastCheckedAt": "2026-12-24T23:02:30.406Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "xwcp83banz",
       "httpStatus": 200
     },
     "nz-tenancy-services-bond": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": "2026-11-28T01:28:20.458Z",
       "status": "ok",
       "hash": "1q49gunae35",
       "httpStatus": 200
     },
     "nz-privacy-commissioner-landlord-guidance": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "f5y7796jos",
       "httpStatus": 200
     },
     "au-vic-cav-new-rental-laws": {
-      "lastCheckedAt": "2026-12-24T23:02:30.406Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "zhn1tzjr12",
       "httpStatus": 200
     },
     "au-nsw-rules-rent-increases": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "2apd57xi1vd",
       "httpStatus": 200
     },
     "au-qld-legislation-rtra-2008-history": {
-      "lastCheckedAt": "2026-12-24T23:02:30.406Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "nv5sqzmf7g",
       "httpStatus": 200
     },
     "nz-hud-healthy-homes-standards": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": "2026-12-05T01:00:28.273Z",
       "status": "ok",
       "hash": "ojtbi0cr4g",
       "httpStatus": 200
     },
     "au-qld-rta-rental-law-changes": {
-      "lastCheckedAt": "2026-12-24T23:02:30.406Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "1wu4talus0f",
-      "httpStatus": 200
+      "httpStatus": 304
     },
     "nz-legislation-rt-fees-regs-1998-xml": {
       "lastCheckedAt": "2026-11-14T01:28:20.489Z",
@@ -408,49 +408,49 @@
       "httpStatus": 202
     },
     "au-nsw-rules-giving-notice": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "1fb7gc9hlxl",
       "httpStatus": 200
     },
     "au-vic-cav-news-rss": {
-      "lastCheckedAt": "2026-12-24T23:02:30.406Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": "2026-12-24T23:02:30.406Z",
-      "status": "changed",
+      "status": "ok",
       "hash": "2fvtug3md2x",
       "httpStatus": 200
     },
     "nz-tenancy-services-giving-notice": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "2d5nu5t9agt",
       "httpStatus": 200
     },
     "au-wa-legislation-rta-1987-atom": {
-      "lastCheckedAt": "2026-12-24T23:02:30.406Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "17xsu0njx59",
       "httpStatus": 200
     },
     "au-qld-rta-news": {
-      "lastCheckedAt": "2026-12-24T23:02:30.406Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": "2026-12-22T00:41:52.669Z",
       "status": "ok",
       "hash": "28btkymlkvt",
-      "httpStatus": 200
+      "httpStatus": 304
     },
     "au-qld-legislation-rtra-2008-whole": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "1b0snbecfri",
       "httpStatus": 200
     },
     "au-wa-consumer-protection-renting": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "bj3atoca6v",
@@ -464,35 +464,35 @@
       "httpStatus": 202
     },
     "au-vic-cav-legislation-updates-rss": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "19865w8svb",
       "httpStatus": 200
     },
     "au-wa-legislation-rta-1987-page": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": "2026-12-12T09:40:50.578Z",
       "status": "ok",
       "hash": "19ruxhp3ic4",
       "httpStatus": 200
     },
     "au-sa-legislation-rta-1995": {
-      "lastCheckedAt": "2026-12-24T23:02:30.406Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "27xqe3y5p57",
       "httpStatus": 200
     },
     "au-wa-consumer-protection-rent-increases": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "5ygblx06fw",
       "httpStatus": 200
     },
     "au-qld-legislation-rtra-title-feed": {
-      "lastCheckedAt": "2026-12-24T23:02:30.406Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "wvjl67o803",
@@ -506,35 +506,35 @@
       "httpStatus": 202
     },
     "au-sa-legislation-rt-regs-2025": {
-      "lastCheckedAt": "2026-12-24T23:02:30.406Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "36lehg9qc6",
       "httpStatus": 200
     },
     "au-qld-legislation-whatsnew-feed": {
-      "lastCheckedAt": "2026-12-24T23:02:30.406Z",
-      "lastChangedAt": "2026-12-24T23:02:30.406Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
+      "lastChangedAt": "2026-12-25T23:01:59.264Z",
       "status": "changed",
-      "hash": "1mt3k882db",
+      "hash": "1apphhantxo",
       "httpStatus": 200
     },
     "au-wa-consumer-protection-commissioner-determinations": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "2f7w3f5smk2",
       "httpStatus": 200
     },
     "au-sa-cbs-rental-reforms": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "tfar9065b3",
       "httpStatus": 200
     },
     "nz-tenancy-services-rent-increases": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": null,
       "status": "ok",
       "hash": "1b8lsg3h1sm",
@@ -548,30 +548,30 @@
       "httpStatus": 202
     },
     "au-wa-legislation-aspassed-atom": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": "2026-12-05T01:00:28.273Z",
       "status": "ok",
       "hash": "1idaxadkuvc",
       "httpStatus": 200
     },
     "au-sa-legislation-whats-new": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
-      "lastChangedAt": "2026-12-05T01:00:28.273Z",
-      "status": "ok",
-      "hash": "tk438gz9cm",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
+      "lastChangedAt": "2026-12-25T23:01:59.264Z",
+      "status": "changed",
+      "hash": "1ynldhfv7lo",
       "httpStatus": 200
     },
     "au-qld-legislation-newbills-feed": {
-      "lastCheckedAt": "2026-12-24T23:02:30.406Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": "2026-12-24T23:02:30.406Z",
-      "status": "changed",
+      "status": "ok",
       "hash": "6ikm1awe4",
       "httpStatus": 200
     },
     "au-sa-cbs-news": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": "2026-12-18T22:05:23.312Z",
-      "status": "changed",
+      "status": "ok",
       "hash": "1lqn34tcz28",
       "httpStatus": 200
     },
@@ -583,7 +583,7 @@
       "httpStatus": 202
     },
     "nz-tenancy-services-rental-bond-data": {
-      "lastCheckedAt": "2026-12-18T22:05:23.312Z",
+      "lastCheckedAt": "2026-12-25T23:01:59.264Z",
       "lastChangedAt": "2026-12-12T09:40:50.578Z",
       "status": "ok",
       "hash": "76fpqmd3l9",
@@ -598,6 +598,56 @@
     }
   },
   "events": [
+    {
+      "id": "ev_nz-taxpolicy-sitemap_26zolfyjr4e",
+      "sourceId": "nz-taxpolicy-sitemap",
+      "detectedAt": "2026-12-25T23:01:59.264Z",
+      "title": "IR Tax Policy sitemap.xml (all pages with <lastmod>) changed",
+      "url": "https://www.taxpolicy.ird.govt.nz/sitemap.xml",
+      "summary": "1 line added, 180 no longer there.",
+      "addedLines": [
+        "https://www.taxpolicy.ird.govt.nz/news/2026/new-dta-uk | 2026-12-21"
+      ],
+      "removedLines": [],
+      "ai": null
+    },
+    {
+      "id": "ev_nz-tenancy-tribunal-orders-solr_102mr3f5mhi",
+      "sourceId": "nz-tenancy-tribunal-orders-solr",
+      "detectedAt": "2026-12-25T23:01:59.264Z",
+      "title": "Tenancy Tribunal orders search - public Solr proxy JSON (count of published orders) changed",
+      "url": "https://forms.justice.govt.nz/forms/publicSolrProxy/solr/TTV2/select?q=*:*&rows=0&wt=json",
+      "summary": "1 line added, 1 no longer there.",
+      "addedLines": [
+        "response.numFound | 33480"
+      ],
+      "removedLines": [],
+      "ai": null
+    },
+    {
+      "id": "ev_au-qld-legislation-whatsnew-feed_1apphhantxo",
+      "sourceId": "au-qld-legislation-whatsnew-feed",
+      "detectedAt": "2026-12-25T23:01:59.264Z",
+      "title": "Queensland legislation - What's New Atom feed (bills, as made, in force) changed",
+      "url": "https://www.legislation.qld.gov.au/feed?id=whatsnew",
+      "summary": "5 no longer there.",
+      "addedLines": [],
+      "removedLines": [],
+      "ai": null
+    },
+    {
+      "id": "ev_au-sa-legislation-whats-new_1ynldhfv7lo",
+      "sourceId": "au-sa-legislation-whats-new",
+      "detectedAt": "2026-12-25T23:01:59.264Z",
+      "title": "SA legislation - What's New? fortnightly newsletter index (PDF links) changed",
+      "url": "https://www.legislation.sa.gov.au/whats-new",
+      "summary": "1 line added.",
+      "addedLines": [
+        "2026.12.18 Whats New.pdf"
+      ],
+      "removedLines": [],
+      "ai": null
+    },
     {
       "id": "ev_au-nsw-fair-trading-news_28e6hcg7f5z",
       "sourceId": "au-nsw-fair-trading-news",
